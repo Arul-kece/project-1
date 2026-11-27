@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arus Kas</string>
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_auto_split">Auto-Split</string>
+    <string name="nav_mutasi">Mutasi</string>
+    <string name="nav_cicilan">Cicilan</string>
+    <string name="header_dashboard">Dashboard Keuangan</string>
+    <string name="header_auto_split">Auto Split</string>
+    <string name="header_mutasi">Mutasi</string>
+    <string name="header_cicilan">Cicilan</string>
+    <string name="cd_toggle_theme">Ubah mode terang atau gelap</string>
+    <string name="cd_sync_settings">Pengaturan sinkronisasi dan Google Sheets</string>
+    <string name="cd_add_transaction">Tambah transaksi baru</string>
+    <string name="cd_add_installment">Tambah cicilan baru</string>
+    <string name="cd_close">Tutup</string>
+    <string name="cd_search">Cari transaksi</string>
+</resources>

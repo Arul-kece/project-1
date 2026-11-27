@@ -1,0 +1,6 @@
+{
+  "name": "Arus Kas",
+  "description": "Aplikasi pencatatan keuangan pribadi dengan Dashboard, Auto-Split, Mutasi, Cicilan, backup real-time ke Google Sheets, sinkronisasi offline, dan mode gelap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
